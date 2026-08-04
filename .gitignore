@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Local data
+open-webui/data/
+hermes/workspace/
+hermes/memory/
+
+# Python/cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
